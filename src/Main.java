@@ -111,5 +111,12 @@ public class Main {
         int[] nums = {2, 3, 1, 2, 4, 3};
         int target = 14;
         System.out.println(methods.smallestWindow(nums, target));
+
+//        methods.scan();
+
+        int[] nums3 = { 2, 5, 1, 2, 3, 5 };
+        System.out.println(methods.sort(nums3, "a"));
+        System.out.println(methods.sort(nums3, "d"));
+        System.out.println(methods.sort(nums3, "u"));
     }
 }

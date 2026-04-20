@@ -1,7 +1,4 @@
-import java.util.HashMap;
-import java.util.HashSet;
-import java.util.LinkedHashMap;
-import java.util.Map;
+import java.util.*;
 
 public class Methods {
     public int firstNumberRepeated(int[] nums) {
@@ -274,5 +271,29 @@ public class Methods {
             right++;
         }
         return (min == Integer.MAX_VALUE) ? 0 : min;
+    }
+
+    public void scan() {
+        Scanner input = new Scanner(System.in);
+        System.out.println("Text? ");
+        String text = input.nextLine();
+        System.out.println("Text:"+text);
+        input.close();
+    }
+
+    public String sort(int[] nums, String order) {
+        List<Integer> list = new ArrayList<>();
+        for (int n : nums) {
+            list.add(n);
+        }
+        if (order.equals("a") || order.equals("d")) {
+            Collections.sort(list);
+            if (order.equals("d")) {
+                Collections.reverse(list);
+            }
+            return list.toString();
+        }
+        System.out.println("Order not specified properly");
+        return list.toString();
     }
 }
